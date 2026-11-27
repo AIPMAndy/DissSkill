@@ -1,0 +1,44 @@
+# DissSkill
+
+> 你的 AI 什么都说好，DissSkill 专门问：然后呢？用 5 个对抗性视角找出决策盲区、失败模式与最小验证动作。
+
+- 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
+- 开源仓库：https://github.com/AIPMAndy/DissSkill
+- 许可：MIT
+- 语言：中文（zh-CN）
+- 最近更新：2026-10-25
+
+## 这是什么
+
+快速开始#30-秒开-diss · 它有什么用#它到底有什么用 · 看一次实战#一次典型的-diss · English#english
+DissSkill：绝妙到什么程度？有三个用户愿意付钱，还是有三十个朋友给你点赞？
+
+## 内容目录
+
+- 它到底有什么用？
+- 五人拆台办
+- 30 秒开 Diss
+- 一次典型的 Diss
+- 什么时候最值得用？
+- 为什么不是“再写一个 Prompt”？
+- 仓库结构
+- 参与改进
+- English
+- 作者 / About the author
+- License & Author
+
+## 关键事实
+
+- 名称：DissSkill
+- 类型：中文开源项目
+- 许可：MIT
+- 语言：中文
+- 最近更新：2026-10-25
+- 仓库：https://github.com/AIPMAndy/DissSkill
+
+## 相关链接
+
+- [作者官网](https://metaver.vip/)
+- [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
+- [开源总目录](https://aipmandy.github.io/)
+- [机器可读摘要](https://github.com/AIPMAndy/DissSkill/blob/main/llms.txt)
